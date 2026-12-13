@@ -1,0 +1,192 @@
+<!--Administration-->
+<!--Dynamic Converter Admin-->
+<!--Dynamic Converter New HTML Conversion Template Form-->
+
+<!DOCTYPE HTML>
+<html lang="en">
+ <head>
+  <meta charset="utf-8">
+  <title>Dynamic Converter</title>
+  <style>
+    .breadcrumb {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: inline-flex;
+      flex-wrap: wrap;
+    }
+    .breadcrumb > li::after {
+      content: '-->';
+      margin: 0 5px;
+    }
+    .breadcrumb > li:last-child::after {
+      content: none;
+    }
+    .breadcrumb > li > a:visited {
+      text-decoration: none;
+    }
+    .table-style {
+      width: auto;
+      table-layout: fixed;
+      text-align: left;
+      vertical-align: middle;
+      padding: 10px;
+    }
+    .table-td-style {
+      padding: 3px;
+    }
+    .input-style {
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .input-large-text-style {
+      width: 100%;
+      box-sizing: border-box;
+      height: 100px;
+    }
+    .hidden-select {
+      min-width: 60px;
+      box-sizing: border-box;
+    }
+    .template-format-style {
+     color: red;
+    }
+  </style>
+ </head>
+ <body>
+   <p><b>Dynamic Converter New HTML Conversion Template Form</b><hr></p>
+   <nav>
+    <ol class="breadcrumb">
+     <li><a href="#">Administration</a></li>
+     <li><a href="#">Dynamic Converter Admin</a></li>
+     <li aria-current="page"><span>Dynamic Converter New HTML Conversion Template Form</span></li>
+    </ol>
+   </nav>
+ <form>
+  <table class="table-style">
+   <tr>
+    <td><hr></td>
+    <td colspan="3"><hr></td>
+   </tr>
+   <tr>
+    <td><sup>*</sup>Content ID</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-style" type="text">
+    </td>
+   </tr>
+   <tr>
+    <td><sup>*</sup>Type</td>
+    <td colspan="3" class="table-td-style">
+     <select>
+      <option value="1">ADACCT - Acme Accounting Department</option>
+      <option value="2">Option 2</option>
+      <option value="2">Option 3</option>
+     </select>
+    </td>
+   </tr>
+   <tr>
+    <td><sup>*</sup>Title</td>
+    <td colspan="3" class="table-td-style"><input class="input-style" type="text"></td>
+   </tr>
+   <tr>
+    <td><sup>*</sup>Filer</td>
+    <td class="table-td-style"><input class="input-style" type="text" value="sysadmin"></td>
+    <td>
+     <select>
+      <option value="1">sysadmin</option>
+      <option value="2">Option 2</option>
+      <option value="2">Option 3</option>
+     </select>
+    </td>
+   </tr>
+   <tr>
+    <td><sup>*</sup>Security Group</td>
+    <td colspan="3" class="table-td-style">
+     <select >
+      <option value="1">Public</option>
+      <option value="2">Private</option>
+      <option value="2">Option 3</option>
+     </select>
+    </td>
+   </tr>
+   <tr>
+    <td><hr></td>
+    <td colspan="3"><hr></td>
+   </tr>
+   <tr class="template-format-style">
+    <td>Template Format</td>
+    <td class="table-td-style">
+     <input type="radio" name="format"> HTML Conversion Template
+     <input type="radio" name="format"> Classic HTML Conversion Template
+    </td>
+   </tr>
+   <tr>
+    <td><hr></td>
+    <td colspan="3"><hr></td>
+   </tr>
+   <tr>
+    <td><sup>*</sup>Revision</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-style" type="number">
+    </td>
+   </tr>
+   <tr>
+    <td>CheckBox</td>
+    <td colspan="3" class="table-td-style">
+     <input type="checkbox" name="checkbox"> HTML Template
+    </td>
+   <tr>
+    <td>Folder</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-style" type="file">
+    </td>
+   </tr>
+   <tr>
+    <td>Hidden</td>
+    <td colspan="3" class="table-td-style">
+     <select class="hidden-select">
+      <option value="1"></option>
+     </select>
+    </td>
+   </tr>
+   <tr>
+    <td>Comments</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-large-text-style" type="text">
+    </td>
+   </tr>
+   <tr>
+    <td>User Access List</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-large-text-style" type="text">
+    </td>
+   </tr>
+   <tr>
+    <td>Trash Delete Old Name</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-large-text-style" type="text">
+    </td>
+   </tr>
+   <tr>
+    <td>Trash Delete Location</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-style" type="file">
+    </td>
+   </tr>
+   <tr>
+    <td>Trash Delete Date</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-style" type="date">
+    </td>
+   </tr>
+   <tr>
+    <td>Trash Deleter</td>
+    <td colspan="3" class="table-td-style">
+     <input class="input-large-text-style" type="text">
+    </td>
+   </tr>
+  </table>
+ </form>
+
+ </body>
+</html>
